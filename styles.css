@@ -1727,3 +1727,18 @@ input {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+/* Layout audit fixes 2027-01-02 */
+html,body{overflow-x:hidden}
+.job-card,.job-card-top>div,.meta-item dd,.article-card{min-width:0}
+.job-role,.job-company,.meta-item dd,.blog-wrap p,.blog-source{overflow-wrap:break-word}
+.blog-source a{overflow-wrap:anywhere}
+.checked-badge{flex-wrap:wrap}
+.footer-bottom-links{flex-wrap:wrap}
+@media (max-width:480px){
+ .meta-item{grid-template-columns:72px minmax(0,1fr)}
+ .job-card{padding:18px}
+ .badge{white-space:normal;text-align:center}
+ .hero-actions .btn{width:100%}
+ .snapshot-card{padding:20px}
+ .blog-wrap{padding:36px 20px 56px}
+}

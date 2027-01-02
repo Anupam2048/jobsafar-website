@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Job market news & career articles — JobSafar Blog</title>
+  <title>About JobSafar</title>
   <meta name="description" content="About JobSafar — an Indian jobs publication from Raipur publishing verified openings, sourced hiring data and career skills.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0B1F3A">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_IN">
   <meta property="og:site_name" content="JobSafar">
-  <meta property="og:title" content="Job market news & career articles">
+  <meta property="og:title" content="About JobSafar">
   <meta property="og:description" content="About JobSafar — an Indian jobs publication from Raipur publishing verified openings, sourced hiring data and career skills.">
   <link rel="icon" type="image/svg+xml" href="assets/jobsafar-logo.svg">
   <link rel="stylesheet" href="styles.css">
@@ -31,12 +31,12 @@
 </head>
 <body>
   <header class="site-header"><div class="container header-inner">
-    <a class="brand" href=""><img src="assets/jobsafar-logo.svg" alt="" width="36" height="36" class="brand-logo"><span class="brand-wordmark">Job<span>Safar</span></span></a>
-    <nav class="site-nav" aria-label="Primary navigation"><ul class="nav-list">
-      <li><a href="#verified-jobs" class="nav-link">Verified Jobs</a></li>
+    <a class="brand" href="./" aria-label="JobSafar home"><img src="assets/jobsafar-logo.svg" alt="" width="36" height="36" class="brand-logo"><span class="brand-wordmark">Job<span>Safar</span></span></a>
+    <nav class="site-nav" id="primary-nav" aria-label="Primary navigation"><ul class="nav-list">
+      <li><a href="./#verified-jobs" class="nav-link">Verified Jobs</a></li>
       <li><a href="blog/" class="nav-link">Blog</a></li>
-      <li><a href="#about" class="nav-link">About</a></li>
-    </ul></nav>
+      <li><a href="./#about" class="nav-link">About</a></li>
+    </ul></nav><button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu"><span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span></button>
   </div></header>
   <main class="blog-wrap">
     <span class="blog-kicker">JobSafar</span>
@@ -44,11 +44,12 @@
     <p>JobSafar is an Indian jobs publication founded in 2026 and based in Raipur, Chhattisgarh. Every day we publish verified job openings, hiring-data articles with source and date, and practical skill and interview guidance for freshers and early-career professionals.</p>
     <p>We are not a recruitment agency and not a government body. We never charge candidates and never guarantee a job or interview. Salary is shown only where the employer stated it, consultancies are labelled, and every listing is checked on its original posting before publishing.</p>
     <p>Research and drafting are assisted by KEN, our named AI editor. All content is reviewed by our admin before publishing, and corrections are made openly when a listing closes early or a detail changes.</p>
-    <p style="margin-top:28px"><a href="./">Home</a> · <a href="blog/">Blog</a> · <a href="#verified-jobs" onclick="location.href='./#verified-jobs'">Verified jobs</a></p>
+    <p style="margin-top:28px"><a href="./">Home</a> · <a href="blog/">Blog</a> · <a href="./#verified-jobs">Verified jobs</a></p>
   </main>
   <footer><div class="container" style="padding:24px 20px;color:var(--text-muted)">
     JobSafar — verified jobs, real hiring data and career skills for India. Never pay any fee for a job application.
     Research assisted by KEN, our named AI editor; reviewed before publishing.
   </div></footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
