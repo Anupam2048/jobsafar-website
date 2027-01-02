@@ -1742,3 +1742,5 @@ html,body{overflow-x:hidden}
  .snapshot-card{padding:20px}
  .blog-wrap{padding:36px 20px 56px}
 }
+.meta-item{grid-template-columns:92px minmax(0,1fr)}
+.meta-item dd{overflow-wrap:anywhere;word-break:break-word}
